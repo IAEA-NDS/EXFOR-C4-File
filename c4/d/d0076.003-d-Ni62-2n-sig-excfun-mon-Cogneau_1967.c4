@@ -1,0 +1,39 @@
+#ENTRY      D0076
+#AUTHOR1    M.Cogneau+
+#YEAR       1967
+#INSTITUTE  (2BLGLEU)
+#TITLE      Absolute cross sections and excitation functions for
+#+          deuteron-induced reactions on the nickel isotopes
+#+          between 2 and 12 MeV
+#AUTHOR(S)  M.Cogneau, L.J.Gilly, J.Cara
+#REF-CODE   (J,NP/A,99,686,1967)
+#REFERENCE  Nucl.Phys.A 99 (1967) 686 (doi:10.1016/0375-9474(67)90379-X)
+#DATASETS   0
+#
+#DATASET    D0076003 
+#DATE       20260902
+#REACTION   28-NI-62(D,2N)29-CU-62,,SIG
+#PROJ       1002
+#TARG       28062
+#MF         3
+#MT         16
+#PRODUCT    29-CU-62
+#C4BEGIN    [ 1002 28062   3  16  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+ 1002 28062   3  16    8661200.          0.036397 0.010159                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    8982400.          0.085869 0.016506                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    9316000.          0.112480 0.021587                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    9650000.          0.156870 0.030476                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    9945200.          0.188570 0.033013                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.0254+7          0.260900 0.049521                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.0575+7          0.293860 0.057142                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.0858+7          0.392860 0.074920                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.1168+7          0.514720 0.100320                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.1465+7          0.636570 0.119360                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.1734+7          0.649230 0.129520                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.2000+7          0.847000 0.170000                                       M.Cogneau+           (67)D0076  3 
+ 1002 28062   3  16    1.2032+7          0.848540 0.168890                                       M.Cogneau+           (67)D0076  3 
+#/DATA      13
+#/DATASET

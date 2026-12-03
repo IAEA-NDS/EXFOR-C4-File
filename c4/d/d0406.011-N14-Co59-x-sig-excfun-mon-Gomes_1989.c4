@@ -1,0 +1,31 @@
+#ENTRY      D0406
+#AUTHOR1    P.R.S.Gomes+
+#YEAR       1989
+#INSTITUTE  (3BZLUSP)
+#TITLE      Fusion of 59Co with light projectiles at near
+#+          barrier energies
+#AUTHOR(S)  P.R.S.Gomes, T.J.P.Penna, E.F.Chagas, R.Liguori Neto, J.C.Acquadro, 
+#+          P.R.Pascholati, E.Crema, C.Tenreiro, N.Carlin Filho, M.M.Coimbra
+#REF-CODE   (J,NIM/A,280,395,1989)
+#REFERENCE  Nucl.Instrum.Meth.A 280 (1989) 395 (doi:10.1016/0168-9002(89)90940-6)
+#DATASETS   0
+#
+#DATASET    D0406011 
+#DATE       20260903
+#REACTION   27-CO-59(7-N-14,X)32-GE-67,,SIG
+#PROJ       7014
+#TARG       27059
+#MF         3
+#MT         454
+#PRODUCT    32-GE-67
+#C4BEGIN    [ 7014 27059   3 454  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+ 7014 27059   3 454    4.0000+7 1000.000 3.2000-3                    32067.9                     P.R.S.Gomes+         (89)D0406 11 
+ 7014 27059   3 454    4.5000+7 1000.000 0.012500                    32067.9                     P.R.S.Gomes+         (89)D0406 11 
+ 7014 27059   3 454    4.8000+7 1000.000 0.021800                    32067.9                     P.R.S.Gomes+         (89)D0406 11 
+ 7014 27059   3 454    5.1000+7 1000.000 0.034100                    32067.9                     P.R.S.Gomes+         (89)D0406 11 
+ 7014 27059   3 454    5.6000+7 1000.000 0.046800                    32067.9                     P.R.S.Gomes+         (89)D0406 11 
+#/DATA      5
+#/DATASET

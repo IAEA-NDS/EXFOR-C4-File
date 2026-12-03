@@ -1,0 +1,31 @@
+#ENTRY      D0351
+#AUTHOR1    R.Liguori Neto+
+#YEAR       1990
+#INSTITUTE  (3BZLUSP)
+#TITLE      Fusion of 16O+46,50Ti near and below the coulomb
+#+          barrier
+#AUTHOR(S)  R.Liguori Neto, J.C.Acquadro, P.R.S.Gomes, A.Szanto De Toledo, 
+#+          C.F.Tenreiro, E.Crema, N.Carlin Filho, M.M.Coimbra
+#REF-CODE   (J,NP/A,512,333,1990)
+#REFERENCE  Nucl.Phys.A 512 (1990) 333
+#DATASETS   0
+#
+#DATASET    D0351003 
+#DATE       20260902
+#REACTION   22-TI-46(8-O-16,X)26-FE-56,,SIG
+#PROJ       8016
+#TARG       22046
+#MF         3
+#MT         454
+#PRODUCT    26-FE-56
+#C4BEGIN    [ 8016 22046   3 454  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+ 8016 22046   3 454    3.3133+7          1.5775-3 2.3793-4           26056.9                     R.Liguori Neto+      (90)D0351  3 
+ 8016 22046   3 454    3.6887+7          8.8742-3 9.1574-4           26056.9                     R.Liguori Neto+      (90)D0351  3 
+ 8016 22046   3 454    4.2024+7          0.041763 4.7050-3           26056.9                     R.Liguori Neto+      (90)D0351  3 
+ 8016 22046   3 454    4.6880+7          0.093928 8.7506-3           26056.9                     R.Liguori Neto+      (90)D0351  3 
+ 8016 22046   3 454    5.6715+7          0.153310 0.012764           26056.9                     R.Liguori Neto+      (90)D0351  3 
+#/DATA      5
+#/DATASET
