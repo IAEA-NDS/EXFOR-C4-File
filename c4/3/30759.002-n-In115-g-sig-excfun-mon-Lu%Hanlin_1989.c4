@@ -1,0 +1,28 @@
+#ENTRY      30759
+#AUTHOR1    Ma Hongchang+
+#YEAR       1989
+#INSTITUTE  (3CPRAEP)
+#TITLE      Absolute measurement of 115In capture cross section
+#+          at 144 and 565 keV
+#AUTHOR(S)  Ma Hongchang, Lu Hanlin, Rong Chaofan, Zhao Wenrong, Ren Peixue, 
+#+          Yang Xiaoyan
+#REF-CODE   (R,INDC(CPR)-16,1989)
+#REFERENCE  Report INDC(CPR)-16, 1989
+#DATASETS   0
+#
+#DATASET    30759002 
+#DATE       20260708
+#REACTION   49-IN-115(N,G)49-IN-116-M1+M2,,SIG
+#PROJ       1
+#TARG       49115
+#MF         3
+#MT         102
+#PRODUCT    49-IN-116-M1+M2
+#C4BEGIN    [    1 49115   3 102+ ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+    1 49115   3 102+   144000.0 10000.00 0.237500 8.6000-3                                       Lu Hanlin+           (89)30759  2 
+    1 49115   3 102+   565000.0 10000.00 0.167500 5.8000-3                                       Lu Hanlin+           (89)30759  2 
+#/DATA      2
+#/DATASET

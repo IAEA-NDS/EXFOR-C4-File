@@ -1,0 +1,25 @@
+#ENTRY      30400
+#AUTHOR1    Z.Dezso+
+#YEAR       1975
+#INSTITUTE  (3HUNKOS)
+#TITLE      Average cross sections for the Cf-252 neutron spectrum
+#AUTHOR(S)  Z.Dezso, J.Csikai
+#REF-CODE   (C,75KARLSR,,29,1975)
+#REFERENCE  Proceedings of Seminar on Aspects of Cf-252,Karlsruhe 1975 page 29
+#DATASETS   0
+#
+#DATASET    30400048 
+#DATE       20260706
+#REACTION   38-SR-0(N,X)38-SR-87-M,,SIG,,FIS
+#PROJ       1
+#TARG       38000
+#MF         3
+#MT         454
+#PRODUCT    38-SR-87-M
+#C4BEGIN    [    1 38000   3 454 A]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+    1 38000   3 454 A  1410000.          0.182000 0.022000           38087.7                     Z.Dezso+             (75)30400 48 
+#/DATA      1
+#/DATASET
