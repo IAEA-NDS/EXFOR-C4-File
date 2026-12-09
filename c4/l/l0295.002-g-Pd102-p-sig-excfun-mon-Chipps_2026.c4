@@ -1,0 +1,43 @@
+#ENTRY      L0295
+#AUTHOR1    K.A.Chipps+
+#YEAR       2026
+#INSTITUTE  (1USAORL)
+#TITLE      Direct cross section measurement of 102Pd(gamma,p)
+#+          and 102Pd(gamma,alpha) for the astrophysical p process
+#AUTHOR(S)  K.A.Chipps, S.D.Pain, D.Lattuada, C.Matei, G.L.Guardo, A.Psaltis, 
+#+          D.L.Balabanski, B.Sudarsan, C.R.Brune, K.Chae, J.D.Conner, 
+#+          H.I.Garland, M.M.Grinder, G.M.Gu, W.R.Hix, H.Karwowski, 
+#+          T.T.King, I.Kuncser, M.La Cognata, A.O.Macchiavelli, C.Marshall, 
+#+          M.Mazzocco, H.Pai, S.Palmerini, A.D.Pappalardo, T.Petruse, 
+#+          R.G.Pizzone, G.G.Rapisarda, A.Ratkiewicz, M.L.Sergi, E.Torres, 
+#+          A.Tumino, A.V.Voinov, W.B.Williams, Iii, Y.Xu, M.P.Zach
+#REF-CODE   (J,PR/C,114,015804,2026)
+#REFERENCE  Phys.Rev.C 114 (2026) 015804 (doi:10.1103/mkfh-1yj9)
+#DATASETS   0
+#
+#DATASET    L0295002 
+#DATE       20261007
+#REACTION   46-PD-102(G,P)45-RH-101,,SIG
+#PROJ       0
+#TARG       46102
+#MF         3
+#MT         103
+#PRODUCT    45-RH-101
+#C4BEGIN    [    0 46102   3 103  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+    0 46102   3 103    1.0000+7 300000.0 5.0000-5 1.0000-5                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.0200+7 306000.0 1.1000-4 2.0000-5                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.0600+7 318000.0 9.0000-5 4.0000-5                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.1200+7 336000.0 7.0000-5 1.0000-5                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.2000+7 360000.0 1.5000-4 2.0000-5                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.3000+7 390000.0 6.4000-4 9.0000-5                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.4000+7 420000.0 1.6100-3 2.1000-4                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.5000+7 450000.0 4.4400-3 5.7000-4                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.6000+7 480000.0 9.0000-3 1.1300-3                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.7000+7 510000.0 0.015480 1.9500-3                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.8000+7 540000.0 0.016240 2.0400-3                                       K.A.Chipps+          (26)L0295  2 
+    0 46102   3 103    1.9000+7 570000.0 0.015210 1.9100-3                                       K.A.Chipps+          (26)L0295  2 
+#/DATA      12
+#/DATASET

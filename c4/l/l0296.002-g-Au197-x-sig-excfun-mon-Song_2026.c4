@@ -1,0 +1,30 @@
+#ENTRY      L0296
+#AUTHOR1    J.Song+
+#YEAR       2026
+#INSTITUTE  (1USAANL)
+#TITLE      Photonuclear cross sections for the 197Au(gamma,pn)
+#+          195mPt reaction near threshold
+#AUTHOR(S)  J.Song, J.Nolen, D.Rotsch, R.Gampa, R.M.De Kruijff, T.Brossard, 
+#+          C.R.Howell, F.Krishichayan, S.W.Finch, Y.K.Wu, S.Mikhailov, 
+#+          M.W.Ahmed, R.V.F.Janssens
+#REF-CODE   (J,PR/C,114,034605,2026)
+#REFERENCE  Phys.Rev.C 114 (2026) 034605 (doi:10.1103/6zdl-krbq)
+#DATASETS   0
+#
+#DATASET    L0296002 
+#DATE       20261007
+#REACTION   79-AU-197(G,X)78-PT-195-M,,SIG
+#PROJ       0
+#TARG       79197
+#MF         3
+#MT         454
+#PRODUCT    78-PT-195-M
+#C4BEGIN    [    0 79197   3 454 A]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+    0 79197   3 454 A  2.7239+7 1509000. 2.1500-4 3.8300-4           78195.7                     J.Song+              (26)L0296  2 
+    0 79197   3 454 A  2.9245+7 1264000. 3.1600-4 5.2700-4           78195.7                     J.Song+              (26)L0296  2 
+    0 79197   3 454 A  3.1053+7 843000.0 5.0000-4 4.0700-4           78195.7                     J.Song+              (26)L0296  2 
+#/DATA      3
+#/DATASET
