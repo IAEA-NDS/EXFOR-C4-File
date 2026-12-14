@@ -1,0 +1,29 @@
+#ENTRY      23859
+#AUTHOR1    P.Perez-Maroto+
+#YEAR       2025
+#INSTITUTE  (2SPNSEU)
+#TITLE      Neutron activation as benchmark for cross section
+#+          evaluations: demonstration through the MACS of 50Cr
+#+          for nuclear technology applications
+#AUTHOR(S)  P.Perez-Maroto, C.Guerrero, B.Fernandez, A.Casanovas-Hoste, 
+#+          M.E.Stamati
+#REF-CODE   (J,PL/B,862,139360,2025)
+#REFERENCE  Phys.Lett.B 862 (2025) 139360 (doi:10.1016/j.physletb.2025.139360)
+#DATASETS   0
+#
+#DATASET    23859002 
+#DATE       20251231
+#REACTION   24-CR-50(N,G)24-CR-51,,SIG,,SPA
+#PROJ       1
+#TARG       24050
+#MF         3
+#MT         102
+#PRODUCT    24-CR-51
+#C4BEGIN    [    1 24050   3 102 A]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+    1 24050   3 102 A  25000.00          0.044200                                                P.Perez-Maroto+      (25)23859  2 
+    1 24050   3 102 A  25000.00          0.051800                                                P.Perez-Maroto+      (25)23859  2 
+#/DATA      2
+#/DATASET

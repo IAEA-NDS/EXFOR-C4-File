@@ -1,0 +1,32 @@
+#ENTRY      23860
+#AUTHOR1    E.Mauerhofer+
+#YEAR       2024
+#INSTITUTE  (2GERJUL)
+#TITLE      Gamma emission from interaction of fission neutrons
+#+          on nickel and zirconium
+#AUTHOR(S)  E.Mauerhofer, N.Ophoven, Z.Ilic, C.Stieghorst, Z.Revay, 
+#+          I.Meleshenkovskii, T.H.Randriamalala
+#REF-CODE   (J,JRN,333,4333,2024)
+#REFERENCE  J.Rad.Nucl.Chem. 333 (2024) 4333 (doi:10.1007/s10967-024-09570-y)
+#DATASETS   0
+#
+#DATASET    23860006 
+#DATE       20251215
+#REACTION   28-NI-64(N,INL)28-NI-64,PAR,DA,G,4PI/SPA
+#PROJ       1
+#TARG       28064
+#MF         14
+#MT         51
+#PRODUCT    28-NI-64
+#C4BEGIN    [    1 28064  14  51 A]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+    1 28064  14  51 A  2180.000          8.5148-3 8.7535-4 6.123-17          878180.0 90.00000   E.Mauerhofer+        (24)23860  6 
+    1 28064  14  51 A  2180.000          0.016393 9.5493-4 6.123-17          930430.0 80.00000   E.Mauerhofer+        (24)23860  6 
+    1 28064  14  51 A  2180.000          3.8197-3 3.1831-4 6.123-17          1263300. 200.0000   E.Mauerhofer+        (24)23860  6 
+    1 28064  14  51 A  2180.000          0.038038 6.9232-3 6.123-17          1345370. 30.00000   E.Mauerhofer+        (24)23860  6 
+    1 28064  14  51 A  2180.000          6.4458-3 7.9577-4 6.123-17          1807700. 300.0000   E.Mauerhofer+        (24)23860  6 
+    1 28064  14  51 A  2180.000          1.1937-3 3.9789-4 6.123-17          2971600. 700.0000   E.Mauerhofer+        (24)23860  6 
+#/DATA      6
+#/DATASET
