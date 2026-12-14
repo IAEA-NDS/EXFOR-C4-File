@@ -1,0 +1,31 @@
+#ENTRY      O2636
+#AUTHOR1    J.L.Rodriguez-Sanchez+
+#YEAR       2017
+#INSTITUTE  (2SPNSAU)
+#TITLE      Knockout and fragmentation reactions using a broad
+#+          range of tin isotopes
+#AUTHOR(S)  J.L.Rodriguez-Sanchez, J.Benlliure, C.A.Bertulani, J.Vargas, 
+#+          Y.Ayyad, H.Alvarez-Pol, J.Atkinson, T.Aumann, S.Beceiro-Novo, 
+#+          K.Boretzky, M.Caamano, E.Casarejos, D.Cortina-Gil, J.Diaz-Cortes, 
+#+          P.Diaz Fernandez, A.Estrade, H.Geissel, A.Kelic-Heil, Yu.A.Litvinov, 
+#+          M.Mostazo, C.Paradela, D.Perez-Loureiro, S.Pietri, A.Prochazka, 
+#+          M.Takechi, H.Weick, J.S.Winfield
+#REF-CODE   (J,PR/C,96,034303,2017)
+#REFERENCE  Phys.Rev.C 96 (2017) 034303 (doi:10.1103/PhysRevC.96.034303)
+#DATASETS   0
+#
+#DATASET    O2636002 
+#DATE       20251215
+#REACTION   6-C-12(50-SN-124,X)ELEM/MASS,,SIG
+#PROJ       50124
+#TARG       6012
+#MF         3
+#MT         454
+#C4BEGIN    [50124  6012   3 454 A]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+50124  6012   3 454 A  1.240+11          0.148000 0.011000           50123.9                     J.L.Rodriguez-Sanchez+(17)O2636  2 
+50124  6012   3 454 A  1.240+11          0.020790 1.2600-3           49123.9                     J.L.Rodriguez-Sanchez+(17)O2636  2 
+#/DATA      2
+#/DATASET

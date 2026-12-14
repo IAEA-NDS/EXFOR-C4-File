@@ -1,0 +1,30 @@
+#ENTRY      O2639
+#AUTHOR1    S.Wilden+
+#YEAR       2025
+#INSTITUTE  (2GERKLN)
+#TITLE      Total cross sections of the 87Rb(p,g)88Sr reaction
+#+          measured via in-beam gamma-ray spectroscopy
+#AUTHOR(S)  S.Wilden, B.Machliner, M.Mueller, A.Zilges
+#REF-CODE   (J,EPJ/A,61,142,2025)
+#REFERENCE  Eur.Phys.J.A 61 (2025) 142 (doi:10.1140/epja/s10050-025-01609-2)
+#DATASETS   0
+#
+#DATASET    O2639002 
+#DATE       20251215
+#REACTION   37-RB-87(P,G)38-SR-88,,SIG
+#PROJ       1001
+#TARG       37087
+#MF         3
+#MT         102
+#PRODUCT    38-SR-88
+#C4BEGIN    [ 1001 37087   3 102  ]
+#DATA       0
+# Prj Targ M MF MT PXC  Energy  dEnergy  Data      dData   Cos/LO   dCos/LO   ELV/HL  dELV/HL I78 Refer (YY)              EntrySubP
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o
+ 1001 37087   3 102    2775866. 23000.77 4.5000-6 1.1000-6                                       S.Wilden+            (25)O2639  2 
+ 1001 37087   3 102    3479964. 22000.93 1.8700-5 4.0000-6                                       S.Wilden+            (25)O2639  2 
+ 1001 37087   3 102    3981738. 22001.06 8.5000-5 1.4000-5                                       S.Wilden+            (25)O2639  2 
+ 1001 37087   3 102    4483516. 22001.20 1.5400-4 2.7000-5                                       S.Wilden+            (25)O2639  2 
+ 1001 37087   3 102    4985296. 22001.33 1.5600-4 5.4000-5                                       S.Wilden+            (25)O2639  2 
+#/DATA      5
+#/DATASET
